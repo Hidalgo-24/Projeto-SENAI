@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Entrar | FitFlow</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="login.css" />
+  </head>
+  <body>
+    <main class="login-layout">
+      <section class="login-panel">
+        <a class="brand" href="index.html"><span class="brand-mark"><i></i><i></i><i></i></span><span>fit<span>flow</span></span></a>
+        <div class="form-wrap">
+          <p class="eyebrow">BEM-VINDO DE VOLTA</p>
+          <h1>Entre na sua conta</h1>
+          <p class="intro">Acesse sua rotina, seus treinos e sua evolução.</p>
+          <form id="login-form">
+            <label>E-mail<input name="email" type="email" placeholder="voce@email.com" required /></label>
+            <label>Senha<input name="password" type="password" placeholder="Sua senha" minlength="6" required /></label>
+            <button type="submit">Entrar <span>→</span></button>
+          </form>
+          <p class="feedback" id="feedback" role="alert"></p>
+          <p class="register-link">Ainda não possui conta? <button id="open-register">Criar conta de aluno grátis</button></p>
+        </div>
+      </section>
+      <aside class="benefits">
+        <div class="shapes"></div>
+        <span class="pill">GESTÃO FEITA PARA VOCÊ</span>
+        <h2>Seu treino.<br><em>Sua evolução.</em></h2>
+        <p>Uma experiência completa para alunos, personal trainers e assessorias.</p>
+        <div class="benefit-list"><div><b>✓</b><span><strong>Aluno grátis</strong>Consulte treinos e serviços</span></div><div><b>✓</b><span><strong>Personal por R$ 80/mês</strong>Gerencie alunos e agenda</span></div><div><b>✓</b><span><strong>Área de assessoria</strong>Planilhas e gestão completa</span></div></div>
+      </aside>
+    </main>
+    <div class="modal-backdrop" id="register-modal"><div class="register-box"><button id="close-register" aria-label="Fechar">×</button><h2>Conta de aluno gratuita</h2><p>Crie sua conta e comece a acompanhar seus treinos.</p><form id="register-form"><label>Nome completo<input name="name" required /></label><label>E-mail<input name="email" type="email" required /></label><label>Senha<input name="password" type="password" minlength="6" required /></label><label>Objetivo<select name="goal"><option>Condicionamento físico</option><option>Ganho de peso</option><option>Perda de peso</option><option>Treino de corrida</option></select></label><button type="submit">Criar conta grátis</button></form></div></div>
+    <script src="login.js"></script>
+  </body>
+</html>

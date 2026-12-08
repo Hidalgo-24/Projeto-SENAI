@@ -1,0 +1,19 @@
+.form-modal { text-align: left; padding: 29px; }
+.form-modal .modal-icon, .form-modal h2, .form-modal > p { text-align: center; }
+.form-modal form { display: grid; gap: 12px; margin-top: 18px; }
+.form-modal label { display: grid; gap: 6px; color: #526477; font-size: 11px; font-weight: 700; }
+.form-modal input, .form-modal select, .form-modal textarea { width: 100%; border: 1px solid #dce4ec; border-radius: 7px; background: #fff; color: #243b50; font: 400 12px 'DM Sans'; padding: 10px; outline: none; }
+.form-modal input:focus, .form-modal select:focus, .form-modal textarea:focus { border-color: #5a92fa; box-shadow: 0 0 0 3px #377cf615; }
+.form-modal textarea { resize: vertical; min-height: 58px; }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.form-modal .primary-button { margin-top: 4px; }
+.form-modal button:disabled { opacity: .65; cursor: wait; }
+.toast.error { background: #b24747; }
+.workout-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.workout-card { min-height: 185px; padding: 22px; background: #fff; border: 1px solid #e9eef3; border-radius: 14px; }
+.workout-card .workout-category { display: inline-block; color: #397cf3; background: #eef5ff; border-radius: 5px; padding: 5px 7px; font-size: 9px; font-weight: 700; }
+.workout-card h2 { margin: 17px 0 7px; font: 700 18px 'Outfit'; color: #18324a; }
+.workout-card p { margin: 0; color: #8290a0; font-size: 12px; line-height: 1.55; }
+.workout-card small { display: block; margin-top: 18px; color: #7e8c9c; font-size: 10px; }
+@media (max-width: 900px) { .workout-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 540px) { .workout-grid { grid-template-columns: 1fr; } }

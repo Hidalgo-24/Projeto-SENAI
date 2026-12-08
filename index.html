@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#18324a" />
+    <title>FitFlow — Personal Trainer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="forms.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" id="sidebar">
+        <a class="brand" href="#inicio" aria-label="FitFlow, página inicial">
+          <span class="brand-mark"><i></i><i></i><i></i></span>
+          <span>fit<span>flow</span></span>
+        </a>
+
+        <div class="trainer-mini">
+          <div class="avatar avatar-blue">LM</div>
+          <div><strong>Lucas Martins</strong><span>Personal trainer</span></div>
+          <button class="dots" aria-label="Mais opções">•••</button>
+        </div>
+
+        <nav class="main-nav" aria-label="Navegação principal">
+          <a class="nav-link active" href="#inicio" data-page="inicio"><svg viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Visão geral</a>
+          <a class="nav-link" href="#agenda" data-page="agenda"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4M17 3v4M3 10h18"/></svg>Agenda <b>3</b></a>
+          <a class="nav-link" href="#alunos" data-page="alunos"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-2a5 5 0 0 1 10 0v2M16 11a3 3 0 1 0-1-5.8M16 15a5 5 0 0 1 5 5v1"/></svg>Meus alunos</a>
+          <a class="nav-link" href="#treinos" data-page="treinos"><svg viewBox="0 0 24 24"><path d="M6 7v10M18 7v10M3 10v4M21 10v4M6 12h12"/></svg><span class="workout-nav-label">Treinos</span></a>
+          <a class="nav-link" href="#servicos" data-page="servicos"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0-1.4 0L5.6 14a2 2 0 0 0-.5 2l.9 2a2 2 0 0 0 1.8 1.2h1.3L17.7 11a1 1 0 0 0 0-1.4z"/><path d="m12 8 4 4M5 5l2 2M18 3v3M21 6h-3"/></svg>Serviços</a>
+          <a class="nav-link" href="#relatorios" data-page="relatorios"><svg viewBox="0 0 24 24"><path d="M5 3h11l3 3v15H5z"/><path d="M16 3v4h4M8 16l2-2 2 1 3-4M8 8h4"/></svg>Relatórios</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+          <a class="nav-link" href="#ajuda"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.7 2.7 0 1 1 4.1 2.3c-1 .6-1.6 1-1.6 2.2M12 17h.01"/></svg>Central de ajuda</a>
+          <a class="nav-link" href="#config"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1-2.1 2.1-.1-.1a1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.5v.2h-3v-.2a1.7 1.7 0 0 0-1-1.5 1.7 1.7 0 0 0-1.9.3l-.1.1-2.1-2.1.1-.1A1.7 1.7 0 0 0 7 15a1.7 1.7 0 0 0-1.5-1H5.3v-3h.2A1.7 1.7 0 0 0 7 10a1.7 1.7 0 0 0-.3-1.9l-.1-.1 2.1-2.1.1.1a1.7 1.7 0 0 0 1.9.3 1.7 1.7 0 0 0 1-1.5v-.2h3v.2a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.9-.3l.1-.1 2.1 2.1-.1.1A1.7 1.7 0 0 0 19.4 10a1.7 1.7 0 0 0 1.5 1h.2v3h-.2a1.7 1.7 0 0 0-1.5 1z"/></svg>Configurações</a>
+        </div>
+      </aside>
+
+      <main>
+        <header class="topbar">
+          <button class="menu-toggle" aria-label="Abrir menu" id="menu-toggle"><span></span><span></span><span></span></button>
+          <div class="topbar-spacer"></div>
+          <button class="icon-button notification" aria-label="Notificações"><svg viewBox="0 0 24 24"><path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg><i></i></button>
+          <button class="profile-button"><div class="avatar avatar-photo">LM</div><span>Lucas</span><svg viewBox="0 0 24 24"><path d="m7 10 5 5 5-5"/></svg></button>
+        </header>
+
+        <section class="page active" id="inicio">
+          <div class="page-heading">
+            <div><p class="eyebrow">SEGUNDA-FEIRA, 18 DE AGOSTO</p><h1>Olá, Lucas <span>👋</span></h1><p class="subheading">Aqui está um resumo do seu dia.</p></div>
+            <button class="primary-button" data-open-appointment><span>+</span> Novo agendamento</button>
+          </div>
+
+          <div class="stat-grid">
+            <article class="stat-card"><div class="stat-icon coral"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.7A4 4 0 0 1 19 11c0 5.5-7 10-7 10z"/></svg></div><div><span>Alunos ativos</span><strong>42</strong><small class="positive">↑ 8,5% <em>este mês</em></small></div></article>
+            <article class="stat-card"><div class="stat-icon orange"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4M17 3v4M3 10h18"/></svg></div><div><span>Treinos hoje</span><strong>06</strong><small><em>3 concluídos</em></small></div></article>
+            <article class="stat-card"><div class="stat-icon purple"><svg viewBox="0 0 24 24"><path d="M5 20V10M12 20V4M19 20v-7"/><path d="M3 20h18"/></svg></div><div><span>Faturamento</span><strong>R$ 4.280</strong><small class="positive">↑ 12,3% <em>este mês</em></small></div></article>
+            <article class="stat-card"><div class="stat-icon mint"><svg viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 8-8 8s-8-3-8-8 3.5-10 8-10 8 5 8 10z"/><path d="M12 3v10l5-3"/></svg></div><div><span>Horas treinadas</span><strong>24h 30m</strong><small><em>esta semana</em></small></div></article>
+          </div>
+
+          <div class="dashboard-grid">
+            <section class="card schedule-card">
+              <div class="card-title"><div><h2>Agenda de hoje</h2><p>18 de agosto</p></div><a href="#agenda" class="text-link">Ver agenda completa <span>→</span></a></div>
+              <div class="timeline">
+                <div class="schedule-row"><time>08:00</time><div class="event blue"><div class="event-avatar a1">AS</div><div><strong>Ana Souza</strong><span>Treino funcional</span></div><span class="event-status">Confirmado</span></div></div>
+                <div class="schedule-row"><time>10:30</time><div class="event orange-event"><div class="event-avatar a2">RC</div><div><strong>Rafael Costa</strong><span>Avaliação física</span></div><span class="event-status">Confirmado</span></div></div>
+                <div class="schedule-row"><time>14:00</time><div class="event pink"><div class="event-avatar a3">JB</div><div><strong>Juliana Barbosa</strong><span>Treino de musculação</span></div><span class="event-status">Pendente</span></div></div>
+                <div class="schedule-row"><time>16:30</time><div class="event green"><div class="event-avatar a4">MF</div><div><strong>Marcos Ferreira</strong><span>Consultoria online</span></div><span class="event-status">Confirmado</span></div></div>
+              </div>
+            </section>
+
+            <section class="card progress-card">
+              <div class="card-title"><div><h2>Evolução dos alunos</h2><p>Últimos 6 meses</p></div><button class="select-button">Peso <span>⌄</span></button></div>
+              <div class="chart-legend"><span><i class="legend-line"></i>Média geral</span><span><i class="legend-dot"></i>Meta</span></div>
+              <div class="chart" aria-label="Gráfico de evolução de peso">
+                <div class="chart-lines"><i></i><i></i><i></i><i></i></div>
+                <svg viewBox="0 0 520 200" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="area" x1="0" x2="0" y1="0" y2="1"><stop offset="0%" stop-color="#4a89fa" stop-opacity=".22"/><stop offset="100%" stop-color="#4a89fa" stop-opacity="0"/></linearGradient></defs><path class="area" d="M0,143 C35,130 56,139 88,119 S132,117 165,103 S215,112 252,79 S301,85 337,67 S377,76 414,43 S467,49 520,18 L520,200 L0,200Z"/><path class="curve" d="M0,143 C35,130 56,139 88,119 S132,117 165,103 S215,112 252,79 S301,85 337,67 S377,76 414,43 S467,49 520,18"/></svg>
+                <div class="chart-labels"><span>Mar</span><span>Abr</span><span>Mai</span><span>Jun</span><span>Jul</span><span>Ago</span></div>
+              </div>
+              <div class="chart-summary"><div><span>Alunos em evolução</span><strong>89%</strong></div><div><span>Meta alcançada</span><strong>76%</strong></div></div>
+            </section>
+          </div>
+
+          <div class="bottom-grid">
+            <section class="card student-card"><div class="card-title"><div><h2>Alunos recentes</h2><p>Novos alunos cadastrados</p></div><a class="text-link" href="#alunos">Ver todos <span>→</span></a></div>
+              <div class="student-list"><div class="student"><div class="avatar av1">CM</div><div><strong>Camila Mendes</strong><span>Iniciou há 2 dias</span></div><div class="tag tag-blue">Funcional</div><button aria-label="Mais opções">•••</button></div><div class="student"><div class="avatar av2">PO</div><div><strong>Pedro Oliveira</strong><span>Iniciou há 5 dias</span></div><div class="tag tag-orange">Hipertrofia</div><button aria-label="Mais opções">•••</button></div><div class="student"><div class="avatar av3">LS</div><div><strong>Larissa Silva</strong><span>Iniciou há 1 semana</span></div><div class="tag tag-purple">Emagrecimento</div><button aria-label="Mais opções">•••</button></div></div>
+            </section>
+            <section class="tips-card"><div class="tip-decoration">✦</div><span class="tip-kicker">DICA FITFLOW</span><h2>Pequenos hábitos<br>geram grandes<br><em>resultados.</em></h2><p>Envie um lembrete para seus alunos manterem a consistência.</p><button class="tip-button" id="send-reminder">Enviar lembrete <span>→</span></button></section>
+          </div>
+        </section>
+
+        <section class="page placeholder-page" id="agenda"><div class="page-heading"><div><p class="eyebrow">ORGANIZAÇÃO</p><h1>Sua agenda</h1><p class="subheading">Acompanhe e organize todos os seus atendimentos.</p></div><button class="primary-button" data-open-appointment><span>+</span> Novo agendamento</button></div><div class="agenda-board card"><div class="calendar-days"><span>SEG<br><b>18</b></span><span>TER<br><b>19</b></span><span class="today">QUA<br><b>20</b></span><span>QUI<br><b>21</b></span><span>SEX<br><b>22</b></span></div><div class="agenda-empty"><span>⌚</span><h2>Pronto para organizar seu dia?</h2><p>Crie um agendamento e ele aparecerá aqui.</p></div></div></section>
+        <section class="page placeholder-page" id="alunos"><div class="page-heading"><div><p class="eyebrow">GESTÃO</p><h1>Meus alunos</h1><p class="subheading" id="students-description">Alunos acompanhando sua evolução.</p></div><button class="primary-button" id="new-student"><span>+</span> Cadastrar aluno</button></div><div class="directory card"><div class="search">⌕ <span>Buscar aluno...</span></div><div class="student-list" id="students-directory"></div></div></section>
+        <section class="page placeholder-page" id="treinos"><div class="page-heading"><div><p class="eyebrow" id="workouts-eyebrow">ROTINA</p><h1 id="workouts-title">Treinos</h1><p class="subheading" id="workouts-description">Crie e acompanhe os treinos cadastrados.</p></div><button class="primary-button" id="new-workout"><span>+</span> Cadastrar treino</button></div><div class="workout-grid" id="workouts-grid"></div></section>
+        <section class="page placeholder-page" id="servicos"><div class="page-heading"><div><p class="eyebrow">CATÁLOGO</p><h1>Seus serviços</h1><p class="subheading">Mostre aos seus alunos tudo o que você oferece.</p></div><button class="primary-button" id="new-service"><span>+</span> Novo serviço</button></div><div class="service-grid" id="services-grid"></div></section>
+        <section class="page placeholder-page" id="relatorios"><div class="page-heading"><div><p class="eyebrow">ACOMPANHAMENTO</p><h1>Relatórios de evolução</h1><p class="subheading">Transforme dados em motivação para seus alunos.</p></div><button class="primary-button" id="new-report"><span>+</span> Criar relatório</button></div><div class="report-empty card"><span>↗</span><h2>Visualize a evolução dos seus alunos</h2><p>Selecione um aluno para gerar um relatório personalizado.</p><button class="secondary-button" id="select-report-student">Criar relatório</button></div></section>
+      </main>
+    </div>
+
+    <div class="modal-backdrop" id="appointment-modal"><div class="modal form-modal"><button class="modal-close" data-close-modal>×</button><span class="modal-icon">+</span><h2>Novo agendamento</h2><p>Registre um atendimento na agenda do profissional.</p><form id="appointment-form"><label>Aluno<select name="student_id" id="appointment-student" required><option value="">Selecione um aluno</option></select></label><label>Serviço<select name="service_id" id="appointment-service" required><option value="">Selecione um serviço</option></select></label><div class="form-row"><label>Data<input type="date" name="date" id="appointment-date" required /></label><label>Horário<input type="time" name="time" required /></label></div><label>Observações<textarea name="notes" placeholder="Opcional"></textarea></label><button class="primary-button" type="submit">Salvar agendamento</button></form></div></div>
+    <div class="modal-backdrop" id="student-modal"><div class="modal form-modal"><button class="modal-close" data-close-modal>×</button><span class="modal-icon">+</span><h2>Cadastrar aluno</h2><p>Os dados ficam salvos no banco de dados do sistema.</p><form id="student-form"><label>Nome completo<input name="name" type="text" placeholder="Ex.: Maria Souza" required /></label><label>E-mail<input name="email" type="email" placeholder="maria@email.com" /></label><label>Telefone<input name="phone" type="tel" placeholder="(00) 00000-0000" /></label><label>Objetivo<select name="goal"><option>Condicionamento físico</option><option>Hipertrofia</option><option>Emagrecimento</option><option>Treino funcional</option></select></label><button class="primary-button" type="submit">Cadastrar aluno</button></form></div></div>
+    <div class="modal-backdrop" id="service-modal"><div class="modal form-modal"><button class="modal-close" data-close-modal>×</button><span class="modal-icon">+</span><h2>Novo serviço</h2><p>Disponibilize um serviço para seus alunos.</p><form id="service-form"><label>Nome do serviço<input name="name" type="text" placeholder="Ex.: Treino em dupla" required /></label><label>Descrição<textarea name="description" placeholder="Descreva o serviço"></textarea></label><div class="form-row"><label>Preço<input name="price" type="number" step="0.01" min="0" placeholder="0,00" required /></label><label>Cobrança<select name="billing_unit"><option value="aula">Por aula</option><option value="mês">Por mês</option><option value="avaliação">Por avaliação</option></select></label></div><button class="primary-button" type="submit">Cadastrar serviço</button></form></div></div>
+    <div class="modal-backdrop" id="report-modal"><div class="modal form-modal"><button class="modal-close" data-close-modal>×</button><span class="modal-icon">↗</span><h2>Relatório de evolução</h2><p>Registre uma nova medição do aluno.</p><form id="report-form"><label>Aluno<select name="student_id" id="report-student" required><option value="">Selecione um aluno</option></select></label><div class="form-row"><label>Peso (kg)<input name="weight" type="number" step="0.1" min="0" placeholder="Ex.: 72,5" /></label><label>Gordura (%)<input name="body_fat" type="number" step="0.1" min="0" max="100" placeholder="Ex.: 21,2" /></label></div><label>Observações<textarea name="notes" placeholder="Evolução percebida, metas e recomendações"></textarea></label><button class="primary-button" type="submit">Salvar relatório</button></form></div></div>
+    <div class="modal-backdrop" id="workout-modal"><div class="modal form-modal"><button class="modal-close" data-close-modal>×</button><span class="modal-icon">⌁</span><h2>Cadastrar treino</h2><p>Monte uma rotina para um aluno.</p><form id="workout-form"><label>Aluno<select name="student_id" id="workout-student" required><option value="">Selecione um aluno</option></select></label><label>Nome do treino<input name="title" placeholder="Ex.: Treino A - inferiores" required /></label><label>Categoria<select name="category"><option>Treino de musculação</option><option>Ganho de peso</option><option>Perda de peso</option><option>Treino de corrida</option><option>Treino funcional</option></select></label><label>Instruções<textarea name="instructions" placeholder="Séries, exercícios e orientações"></textarea></label><button class="primary-button" type="submit">Salvar treino</button></form></div></div>
+    <div class="toast" id="toast">Lembrete enviado aos seus alunos ✓</div>
+    <script src="script.js"></script>
+  </body>
+</html>

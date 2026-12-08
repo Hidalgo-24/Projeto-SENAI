@@ -1,0 +1,17 @@
+{
+  "name": "fitflow-senai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sistema de gestão para personal trainers",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "15.5.10",
+    "react": "19.1.1",
+    "react-dom": "19.1.1"
+  }
+}

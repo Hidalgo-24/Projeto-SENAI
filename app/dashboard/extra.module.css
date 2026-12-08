@@ -1,0 +1,368 @@
+
+.navButton {
+    width: 100%;
+    border: 0;
+    background: transparent;
+    border-radius: 9px;
+    padding: 13px;
+    color: #687789;
+    font-size: 13px;
+    font-weight: 600;
+    text-align: left;
+    cursor: pointer;
+}
+
+.navButton:hover,
+.navSelected {
+    background: #eef4ff !important;
+    color: #377cf6 !important;
+}
+
+.pageTitle {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0 0 15px;
+}
+
+.pageTitle h2 {
+    font: 700 24px 'Outfit';
+    margin: 0;
+}
+
+.pageTitle p {
+    font-size: 12px;
+    color: #8492a0;
+    margin: 5px 0;
+}
+
+.pageTitle button,
+.empty button {
+    border: 0;
+    border-radius: 8px;
+    background: #377cf6;
+    color: #fff;
+    padding: 11px 13px;
+    font-size: 11px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.clickable {
+    cursor: pointer;
+}
+
+.empty {
+    background: #fff;
+    border: 1px solid #e8eef4;
+    border-radius: 14px;
+    padding: 65px 20px;
+    text-align: center;
+}
+
+.empty > span {
+    font-size: 36px;
+    color: #6f9af2;
+}
+
+.empty h2 {
+    font: 700 20px 'Outfit';
+    margin: 10px 0 5px;
+}
+
+.empty p {
+    font-size: 12px;
+    color: #8795a4;
+    margin: 0 0 19px;
+}
+
+/* LISTA DE ALUNOS */
+.student {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    padding: 11px 0;
+    border-bottom: 1px solid #edf1f5;
+}
+
+.student:last-child {
+    border: 0;
+}
+
+.student > i {
+    display: grid;
+    place-items: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background: #eaf2ff;
+    color: #3d7ce4;
+    font-style: normal;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.student b,
+.student span {
+    display: block;
+}
+
+.student b {
+    font-size: 12px;
+}
+
+.student span {
+    color: #8694a3;
+    font-size: 10px;
+    margin-top: 3px;
+}
+
+/* BOTÕES EDITAR E EXCLUIR */
+.student button {
+    margin-left: auto;
+    border: 1px solid #54b3dc;
+    background: #2794c5;
+    color: #ffffff;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 700;
+    padding: 8px 13px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+/* BOTÃO EXCLUIR DOS ALUNOS */
+.student .deleteButton {
+    margin-left: 5px !important;
+    border: 1px solid #54b3dc !important;
+    background: #2794c5 !important;
+    color: #ffffff !important;
+    padding: 8px 13px !important;
+}
+
+/* BOTÃO EXCLUIR DAS PLANILHAS */
+.remove {
+    display: inline-block;
+    margin-left: 6px !important;
+    padding: 6px 12px !important;
+    border: 1px solid #54b3dc !important;
+    border-radius: 20px !important;
+    background: #2794c5 !important;
+    color: #ffffff !important;
+    font-size: 10px !important;
+    font-weight: 700 !important;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+/* EFEITO AO PASSAR O MOUSE */
+.student button:hover,
+.remove:hover {
+    background: #187da9 !important;
+    border-color: #187da9 !important;
+    color: #ffffff !important;
+}
+
+/* NOTIFICAÇÕES */
+.notice {
+    position: fixed;
+    right: 24px;
+    bottom: 24px;
+    z-index: 3;
+    background: #18324a;
+    color: #fff;
+    border-radius: 8px;
+    padding: 13px 16px;
+    font-size: 12px;
+    box-shadow: 0 12px 30px #10294433;
+}
+
+/* MODAL */
+.backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 8;
+    display: grid;
+    place-items: center;
+    background: #10294588;
+    padding: 20px;
+}
+
+.modal {
+    width: min(440px, 100%);
+    max-height: calc(100vh - 40px);
+    overflow: auto;
+    position: relative;
+    background: #fff;
+    border-radius: 16px;
+    padding: 29px;
+    box-shadow: 0 25px 65px #1029454d;
+}
+
+.modal > span {
+    width: 41px;
+    height: 41px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: #eaf3ff;
+    color: #367af2;
+    font-size: 22px;
+    margin: auto;
+}
+
+.modal h2 {
+    text-align: center;
+    font: 700 23px 'Outfit';
+    margin: 11px 0 5px;
+}
+
+.modal p {
+    text-align: center;
+    color: #8290a0;
+    font-size: 12px;
+    margin: 0 0 18px;
+}
+
+.modal label {
+    display: grid;
+    gap: 6px;
+    color: #526477;
+    font-size: 11px;
+    font-weight: 700;
+    margin-top: 11px;
+}
+
+.modal input,
+.modal textarea {
+    border: 1px solid #dce4ec;
+    border-radius: 7px;
+    padding: 10px;
+    font: 400 12px 'DM Sans';
+    outline: none;
+}
+
+.modal textarea {
+    resize: vertical;
+    min-height: 64px;
+}
+
+.modal input:focus,
+.modal textarea:focus {
+    border-color: #5a92fa;
+    box-shadow: 0 0 0 3px #377cf615;
+}
+
+.modal .save {
+    width: 100%;
+    height: 43px;
+    border: 0;
+    background: #377cf6;
+    color: #fff;
+    border-radius: 8px;
+    margin-top: 19px;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.close {
+    position: absolute;
+    right: 12px;
+    top: 8px;
+    border: 0;
+    background: transparent;
+    font-size: 27px;
+    color: #7e8b98;
+    cursor: pointer;
+}
+
+/* EVOLUÇÃO */
+.evolutionGrid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 17px;
+}
+
+.evolution {
+    background: #fff;
+    border: 1px solid #e8eef4;
+    border-radius: 14px;
+    padding: 22px;
+}
+
+.evolution > span {
+    font-size: 9px;
+    color: #4787ed;
+    background: #eef5ff;
+    border-radius: 5px;
+    padding: 5px 6px;
+    font-weight: 700;
+}
+
+.evolution h3 {
+    font: 700 19px 'Outfit';
+    margin: 17px 0 8px;
+}
+
+.evolution p {
+    font-size: 12px;
+    line-height: 1.7;
+    color: #8090a1;
+    margin: 0;
+}
+
+.evolution p b {
+    color: #253e58;
+}
+
+.evolution small {
+    display: block;
+    color: #8d99a7;
+    font-size: 10px;
+    margin-top: 13px;
+}
+
+.evolution div {
+    display: flex;
+    gap: 7px;
+    margin-top: 16px;
+}
+
+.evolution button {
+    border: 1px solid #dce6f2;
+    background: #fff;
+    color: #397cf3;
+    border-radius: 6px;
+    font-size: 10px;
+    font-weight: 700;
+    padding: 7px 9px;
+    cursor: pointer;
+}
+
+.evolution button + button {
+    color: #397cf3;
+    border-color: #dce6f2;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 700px) {
+    .pageTitle {
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .pageTitle button {
+        white-space: nowrap;
+    }
+
+    .notice {
+        left: 18px;
+        right: 18px;
+        bottom: 18px;
+    }
+
+    .evolutionGrid {
+        grid-template-columns: 1fr;
+    }
+}

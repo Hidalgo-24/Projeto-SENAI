@@ -1,0 +1,166 @@
+/* Tema visual extraído das telas Htraining do Figma. */
+.figmaDashboard {
+  display: block !important;
+  min-height: 100vh;
+  background: #000 !important;
+  color: #fff;
+}
+.figmaDashboard > aside {
+  position: relative;
+  display: block !important;
+  width: 100% !important;
+  min-height: 177px;
+  padding: 33px 3.4vw 15px;
+  background: #000 !important;
+  border: 0 !important;
+  border-top: 2px solid #535353 !important;
+}
+.figmaDashboard > aside > div:first-child {
+  color: #fff !important;
+  font: 400 25px/1 'DM Sans', sans-serif !important;
+  gap: 0 !important;
+}
+.figmaDashboard > aside > div:first-child > span { display: none; }
+.figmaDashboard > aside > div:first-child::first-letter { color: #0bb8ec; }
+.figmaDashboard > aside > div:nth-child(2) { display: none !important; }
+.figmaDashboard > aside nav {
+  display: flex !important;
+  justify-content: center;
+  gap: 34px;
+  margin: 58px auto 0 !important;
+  max-width: 780px;
+}
+.figmaDashboard > aside nav button {
+  width: auto !important;
+  margin: 0 !important;
+  padding: 12px 26px !important;
+  border: 0 !important;
+  border-radius: 25px !important;
+  background: linear-gradient(#303637, #121d1e) !important;
+  color: #fff !important;
+  font: 700 14px 'Roboto Slab', serif !important;
+  text-align: center !important;
+}
+.figmaDashboard > aside nav button:hover,
+.figmaDashboard > aside nav button[class*="navSelected"] { background: #288fc4 !important; }
+.figmaDashboard > aside > button:last-child {
+  position: absolute;
+  right: 4.2vw;
+  top: 28px;
+  width: auto !important;
+  margin: 0 !important;
+  padding: 9px 24px !important;
+  border: 2px solid #9d4e4e !important;
+  border-radius: 24px !important;
+  background: linear-gradient(#2e383a, #151d1e) !important;
+  color: #ff1d1d !important;
+  font: 700 12px 'Roboto Slab', serif !important;
+}
+.figmaDashboard > section {
+  width: min(1120px, 100%) !important;
+  min-height: calc(100vh - 177px);
+  margin: 0 auto;
+  padding: 7px 7vw 70px !important;
+  background: #000 !important;
+}
+.figmaDashboard > section > header { display: none !important; }
+.figmaDashboard h2, .figmaDashboard h3 { font-family: 'Roboto Slab', serif !important; color: #fff !important; }
+.figmaDashboard [class*="pageTitle"] { margin: 0 0 24px !important; color: #fff; }
+.figmaDashboard [class*="pageTitle"] p { color: #b9d3d7 !important; }
+.figmaDashboard [class*="pageTitle"] button,
+.figmaDashboard [class*="welcome"] button {
+  border: 1px solid #75a7be !important;
+  border-radius: 25px !important;
+  background: #288fc4 !important;
+  color: #fff !important;
+  font-family: 'Roboto Slab', serif !important;
+  box-shadow: none !important;
+}
+.figmaDashboard [class*="card"],
+.figmaDashboard [class*="welcome"],
+.figmaDashboard [class*="evolution"],
+.figmaDashboard [class*="empty"] {
+  background: linear-gradient(135deg, #143e44, #205b65) !important;
+  border-color: #6f8d91 !important;
+  color: #fff !important;
+}
+.figmaDashboard [class*="card"], .figmaDashboard [class*="welcome"] { border-radius: 40px !important; }
+.figmaDashboard [class*="metric"],
+.figmaDashboard [class*="workouts"] article {
+  background: linear-gradient(145deg, #354446, #596669) !important;
+  border-color: #aab1b2 !important;
+  border-radius: 27px !important;
+  color: #fff !important;
+}
+.figmaDashboard [class*="metric"] > i { background: #315d8f !important; color: #fff !important; border-radius: 50% !important; }
+.figmaDashboard [class*="metric"] span,
+.figmaDashboard [class*="metric"] small,
+.figmaDashboard [class*="workouts"] p,
+.figmaDashboard [class*="evolution"] p,
+.figmaDashboard [class*="evolution"] p b,
+.figmaDashboard [class*="evolution"] small { color: #e4eeee !important; }
+.figmaDashboard [class*="workouts"] span,
+.figmaDashboard [class*="evolution"] > span,
+.figmaDashboard [class*="workouts"] small { color: #0bc0f1 !important; background: transparent !important; }
+.figmaDashboard [class*="event"] > div {
+  background: linear-gradient(#3b4648, #526164) !important;
+  border: 1px solid #a9afaf !important;
+  border-radius: 24px !important;
+}
+.figmaDashboard [class*="event"] time,
+.figmaDashboard [class*="event"] span,
+.figmaDashboard [class*="event"] small { color: #fff !important; }
+.figmaDashboard [class*="student"] { border-color: #6c7d7f !important; color: #fff !important; }
+.figmaDashboard [class*="student"] > i { background: #288fc4 !important; color: #fff !important; }
+.figmaDashboard [class*="student"] span { color: #d2e2e4 !important; }
+.figmaDashboard [class*="student"] button,
+.figmaDashboard [class*="evolution"] button {
+  border: 1px solid #8aa5a9 !important;
+  border-radius: 20px !important;
+  background: #288fc4 !important;
+  color: #fff !important;
+}
+.figmaDashboard [class*="backdrop"] { background: #000c !important; }
+.figmaDashboard [class*="modal"] {
+  border: 1px solid #9aa4a5 !important;
+  border-radius: 34px !important;
+  background: linear-gradient(135deg, #143e44, #205b65) !important;
+  color: #fff !important;
+}
+.figmaDashboard [class*="modal"] h2,
+.figmaDashboard [class*="modal"] p,
+.figmaDashboard [class*="modal"] label { color: #fff !important; }
+.figmaDashboard [class*="modal"] input,
+.figmaDashboard [class*="modal"] textarea {
+  border: 1px solid #a7b0b0 !important;
+  border-radius: 21px !important;
+  background: linear-gradient(#3c4749, #576568) !important;
+  color: #fff !important;
+}
+.figmaDashboard [class*="modal"] [class*="save"] {
+  border: 1px solid #76e3ad !important;
+  border-radius: 25px !important;
+  background: #06cf75 !important;
+  color: #fff !important;
+  font-family: 'Roboto Slab', serif !important;
+}
+.figmaDashboard [class*="modal"] select {
+  width: 100%;
+  padding: 10px 35px 10px 12px;
+  border: 1px solid #a7b0b0;
+  border-radius: 21px;
+  background: linear-gradient(#3c4749, #576568);
+  color: #fff;
+  font: 400 12px 'DM Sans', sans-serif;
+  outline: none;
+}
+.figmaDashboard [class*="modal"] select:focus { border-color: #0bb9e8; box-shadow: 0 0 0 3px #0bb9e833; }
+.figmaDashboard [class*="modal"] select option { background: #264d53; color: #fff; }
+@media (max-width: 700px) {
+  .figmaDashboard > aside { min-height: 345px; padding: 35px 20px; }
+  .figmaDashboard > aside > div:first-child { font-size: 20px !important; }
+  .figmaDashboard > aside nav { display: grid !important; gap: 14px; width: 146px; margin-top: 50px !important; }
+  .figmaDashboard > aside nav button { width: 146px !important; padding: 12px 8px !important; }
+  .figmaDashboard > aside > button:last-child { right: 30px; top: 27px; padding: 8px 17px !important; }
+  .figmaDashboard > section { padding: 8px 31px 60px !important; }
+}
